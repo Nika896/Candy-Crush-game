@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>CodeWithCurious.com - Candy Crush</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" charset="utf-8"></script>
+  </head>
+  <body>
+    <div class="header">
+      <h1 class="game-title">Candy Crush Game</h1>
+      <div class="subtitle">Match 3 or more candies to crush them!</div>
+    </div>
+    <div class="game-container">
+      <div class="stats-panel">
+        <div class="stat-box">
+          <h3>Score</h3>
+          <h1 id="score">0</h1>
+        </div>
+        <div class="stat-box">
+          <h3>Time</h3>
+          <h1 id="timer">60</h1>
+        </div>
+        <div class="stat-box">
+          <h3>Coins</h3>
+          <h1 id="coins">0</h1>
+        </div>
+        <button class="restart-btn" onclick="location.reload()">Restart</button>
+        <button class="shop-btn" id="shopBtn">🛍️ Shop</button>
+      </div>
+      <div class="grid"></div>
+    </div>
+
+    <div class="shop-modal" id="shopModal">
+      <div class="shop-content">
+        <div class="shop-header">
+          <h2>🛍️ Shop</h2>
+          <button class="close-shop-btn" id="closeShopBtn">✕</button>
+        </div>
+        <div class="shop-items">
+          <div class="shop-item" data-type="power-up">
+            <div class="item-icon">⚡</div>
+            <h3>Power-Up</h3>
+            <p>Get a random power-up</p>
+            <p class="price">50 coins</p>
+            <button class="buy-btn" data-cost="50" data-type="power-up">Buy</button>
+          </div>
+          <div class="shop-item" data-type="time">
+            <div class="item-icon">⏱️</div>
+            <h3>Extra Time</h3>
+            <p>+30 seconds</p>
+            <p class="price">75 coins</p>
+            <button class="buy-btn" data-cost="75" data-type="time">Buy</button>
+          </div>
+          <div class="shop-item" data-type="combo">
+            <div class="item-icon">🔄</div>
+            <h3>Auto Combo</h3>
+            <p>x2 combo multiplier</p>
+            <p class="price">100 coins</p>
+            <button class="buy-btn" data-cost="100" data-type="combo">Buy</button>
+          </div>
+          <div class="shop-item" data-type="special">
+            <div class="item-icon">✨</div>
+            <h3>Special Boost</h3>
+            <p>Random special effect</p>
+            <p class="price">150 coins</p>
+            <button class="buy-btn" data-cost="150" data-type="special">Buy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="game-over-modal" id="gameOverModal">
+      <div class="game-over-content">
+        <h2>Game Over!</h2>
+        <div class="final-stats">
+          <div class="stat">
+            <span>Final Score</span>
+            <h3 id="finalScore">0</h3>
+          </div>
+          <div class="stat">
+            <span>Time Reason</span>
+            <h3 id="gameOverReason">Time's up!</h3>
+          </div>
+        </div>
+        <button class="play-again-btn" onclick="location.reload()">Play Again</button>
+      </div>
+    </div>
+  </body>
+</html>
